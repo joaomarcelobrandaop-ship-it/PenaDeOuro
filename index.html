@@ -1392,7 +1392,7 @@ const GUIA = [
     bom:["Junta beleza e produção, raro nas ornamentais","O ovo escuro vende sozinho","Temperamento tranquilo","Boa opção de dupla aptidão"],
     ate:["A cor do ovo clareia ao longo do ciclo de postura","Padrão de cor exigente em exposição","Menos afetuosa que Sedosa ou Belga"] },
 
-  { nome:"Ameraucana", grupo:"Raça média", temos:true, ovoCor:"azul",
+  { nome:"Ameraucana", grupo:"Raça média", temos:false, ovoCor:"azul",
     foto:F.f43,
     resumo:"Põe ovo azul de verdade. Tem barba e costeletas, crista ervilha e canela ardósia — é esse conjunto que separa a Ameraucana pura da Easter Egger vendida como tal. Rústica e ativa, mas arisca.",
     porte:"Galo 2,6 a 3 kg · Galinha 2,2 a 2,5 kg", pesoRef:2.3,
@@ -1419,7 +1419,7 @@ const GUIA = [
     bom:["O desenho laceado é dos mais bonitos que existem","Bota bem o ano todo, ao contrário da maioria das ornamentais","Corpo compacto suporta frio e calor","Temperamento calmo, boa para iniciante"],
     ate:["O laceado perfeito é difícil: boa parte da progênie sai fora do padrão","Menos exótica que uma Cemani ou uma Show Girl","Pode ficar mandona com raças menores"] },
 
-  { nome:"Gigante de Jersey", grupo:"Raça grande", temos:true, ovoCor:"marrom",
+  { nome:"Gigante de Jersey", grupo:"Raça grande", temos:false, ovoCor:"marrom",
     foto:F.f74,
     resumo:"A maior raça de galinha do mundo, com galo de até 6,4 kg. Bota razoavelmente bem e é tranquila apesar do porte. Leva de 8 a 9 meses para crescer, comendo o tempo todo.",
     porte:"Galo 5,9 a 6,4 kg · Galinha 4,5 a 5,4 kg", pesoRef:4.8,
@@ -1526,13 +1526,6 @@ const PLANTEL = [
     observacoes:"Matrizes não são fotografadas individualmente enquanto não estão à venda.",
     fotos:[F.f39,F.f40,F.f41,F.f42] },
 
-  { id:"PO-J-05", nome:"—",        raca:"Ameraucana", variedade:"—", sexo:"Galinha", nascimento:"2026-01", modulo:"J", lote:"—",
-    paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Ave adquirida · origem a confirmar",
-    status:"Reprodutor", venda:true, preco:750,
-    destaque:"Ameraucana barbuda de 7 meses, em idade de postura. Barba e costeletas fartas, crista ervilha e canela ardósia — é esse conjunto que distingue a Ameraucana verdadeira da mestiça vendida como tal. Põe ovo azul.",
-    observacoes:"Matriz do módulo J, divide o espaço com o galo e as três matrizes Marans. Está no plantel, mas ouço proposta.",
-    fotos:[F.f43] },
-
   { id:"PO-H-01", nome:"—", raca:"Sedosa Show Girl", variedade:"—", sexo:"Galo", nascimento:"2026-01", modulo:"H", lote:"—",
     paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Criatório Pedro Moreira",
     status:"Reprodutor", preco:null,
@@ -1613,13 +1606,6 @@ const PLANTEL = [
     observacoes:"18 meses.",
     fotos:[F.f58,F.f59] },
 
-  { id:"PO-A-02", nome:"—", raca:"GSB — Sertaneja Balão", variedade:"—", sexo:"Galo", nascimento:"2026-02", modulo:"A", lote:"—",
-    paiId:"PO-A-01", paiModulo:"A", maeModulo:"A", origemSangue:"Nascido no plantel — filho do reprodutor PO-A-01",
-    status:"À venda", venda:true, preco:200,
-    destaque:"Galo GSB (Sertaneja Balão) de 6 meses, filho do reprodutor PO-A-01 — paternidade controlada, nascido aqui no plantel. Raça gigante brasileira, rústica e mansa.",
-    observacoes:"6 meses. À venda.",
-    fotos:[F.f60,F.f61,F.f62] },
-
   { id:"PO-A-03", codigos:["PO-A-03","PO-A-04","PO-A-05"], qtd:3,
     nome:"—", raca:"GSB — Sertaneja Balão", variedade:"Mil flores · ovo verde · ovo azul", sexo:"Galinha", nascimento:"2025-02", modulo:"A", lote:"—",
     paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"PO-A-03 do Criatório Silva · PO-A-04 e PO-A-05 com origem a confirmar",
@@ -1627,35 +1613,6 @@ const PLANTEL = [
     destaque:"As três matrizes GSB (Sertaneja Balão) do módulo A, todas com 18 meses: uma mil flores, uma que põe ovo verde e uma que põe ovo azul. Gigante brasileira, rústica e ótima chocadeira.",
     observacoes:"Matrizes não são fotografadas individualmente enquanto não estão à venda.",
     fotos:[F.f63,F.f64,F.f65,F.f66] },
-
-  { id:"PO-A-07", nome:"—", raca:"Gigante de Jersey", variedade:"Branca", sexo:"Galinha", nascimento:"2026-01", modulo:"A", lote:"—",
-    paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Ave adquirida · origem a confirmar",
-    status:"À venda", venda:true, preco:300,
-    destaque:"Gigante de Jersey branca de 7 meses, à venda. A maior raça de galinha do mundo — porte imponente e temperamento tranquilo. Ainda em crescimento nesta idade.",
-    observacoes:"7 meses. À venda. Vive na área A.",
-    fotos:[F.f67,F.f68] },
-
-  { id:"PO-A-08", nome:"—", raca:"Gigante de Jersey", variedade:"Azul", sexo:"Galinha", nascimento:"2026-01", modulo:"A", lote:"—",
-    paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Ave adquirida · origem a confirmar",
-    status:"À venda", venda:true, preco:250,
-    destaque:"Gigante de Jersey azul de 7 meses, à venda. A maior raça de galinha do mundo — porte imponente e temperamento tranquilo. Ainda em crescimento nesta idade.",
-    observacoes:"7 meses. À venda. Vive na área A.",
-    fotos:[F.f69,F.f70] },
-
-
-  { id:"PO-N-01", nome:"—", raca:"Rhode Island Red", variedade:"—", sexo:"Galo", nascimento:"2026-01", modulo:"N", lote:"—",
-    paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Ave adquirida · origem a confirmar",
-    status:"Reprodutor", preco:null,
-    destaque:"Reprodutor do módulo N. Vermelho-escuro profundo, com brilho esverdeado na golada e na cauda. Crista simples grande e canela amarela. É a raça de melhor postura do plantel.",
-    observacoes:"Mais de 7 meses. Módulo em formação — vamos aumentar o número de matrizes.",
-    fotos:[F.f51,F.f52,F.f53] },
-
-  { id:"PO-N-02", nome:"—", raca:"Rhode Island Red", variedade:"—", sexo:"Galinha", nascimento:"2026-01", modulo:"N", lote:"—",
-    paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Ave adquirida · origem a confirmar",
-    status:"Reprodutor", preco:null,
-    destaque:"Matriz do módulo N. Vermelho uniforme e corpo em bloco, no padrão da raça. Rhode Island Red põe de 250 a 300 ovos por ano — nenhuma outra do plantel chega perto.",
-    observacoes:"Mais de 7 meses. Primeira matriz do módulo.",
-    fotos:[F.f54,F.f55,F.f56] },
 
   { id:"PINT-SERAMA", pintinho:true, nome:"—", raca:"Serama", variedade:"—", sexo:"Pintinho", nascimento:"—", modulo:"B", lote:"—",
     paiId:"—", paiModulo:"—", maeModulo:"—", origemSangue:"Nascem no módulo B do plantel (reprodutor e matrizes Serama).",
